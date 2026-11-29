@@ -6,18 +6,18 @@
 
 ---
 
-## 🌟 [今日 (2026-11-28)](reports/2026-11-28.md)
+## 🌟 [今日 (2026-11-29)](reports/2026-11-29.md)
 
 | # | 项目 | Stars | 日均增长 | 分类 |
 |---|------|-------|----------|------|
-| 🥇 | [morluto/rea](https://github.com/morluto/rea) | 481,340 | 🚀 2109/天 | 🧩 Agent Skills |
-| 🥈 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 200,251 | 🚀 1183/天 | 🧩 Agent Skills |
-| 🥉 | [mattpocock/skills](https://github.com/mattpocock/skills) | 334,372 | 🚀 1123/天 | 🧩 Agent Skills |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,364 | 🚀 1072/天 | 🛡️ AI 安全 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 311,985 | 🚀 993/天 | 🧩 Agent Skills |
+| 🥇 | [morluto/rea](https://github.com/morluto/rea) | 482,410 | 🚀 2105/天 | 🧩 Agent Skills |
+| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 334,919 | 🚀 1121/天 | 🧩 Agent Skills |
+| 🥉 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,411 | 🚀 1069/天 | 🛡️ AI 安全 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 312,580 | 🚀 992/天 | 🧩 Agent Skills |
+| 5 | [obra/superpowers](https://github.com/obra/superpowers) | 329,254 | 🚀 793/天 | 🧩 Agent Skills |
 
 ---
 
 ## 📅 历史日报
 
-- [2026年11月28日 星期六](reports/2026-11-28.md)
+- [2026年11月29日 星期日](reports/2026-11-29.md)
