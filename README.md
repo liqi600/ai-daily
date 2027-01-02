@@ -6,18 +6,18 @@
 
 ---
 
-## 🌟 [今日 (2027-01-01)](reports/2027-01-01.md)
+## 🌟 [今日 (2027-01-02)](reports/2027-01-02.md)
 
 | # | 项目 | Stars | 日均增长 | 分类 |
 |---|------|-------|----------|------|
-| 🥇 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48,362 | 🚀 2811/天 | 🤖 AI Agent |
-| 🥈 | [morluto/rea](https://github.com/morluto/rea) | 518,523 | 🚀 1978/天 | 🧩 Agent Skills |
-| 🥉 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 87,589 | 🚀 1291/天 | 🤖 AI Agent |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 363,745 | 🚀 1096/天 | 🧩 Agent Skills |
-| 5 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,223 | 🚀 986/天 | 🛡️ AI 安全 |
+| 🥇 | [morluto/rea](https://github.com/morluto/rea) | 519,689 | 🚀 1975/天 | 🧩 Agent Skills |
+| 🥈 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 88,968 | 🚀 1292/天 | 🤖 AI Agent |
+| 🥉 | [mattpocock/skills](https://github.com/mattpocock/skills) | 365,051 | 🚀 1097/天 | 🧩 Agent Skills |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,275 | 🚀 984/天 | 🛡️ AI 安全 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 333,223 | 🚀 954/天 | 🧩 Agent Skills |
 
 ---
 
 ## 📅 历史日报
 
-- [2027年01月01日 星期五](reports/2027-01-01.md)
+- [2027年01月02日 星期六](reports/2027-01-02.md)
